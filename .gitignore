@@ -1,0 +1,16 @@
+# Visual Studio / Build files
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+*.tmp
+*.log
+*.zip
+
+*.exe
+*.dll
+*.runtimeconfig.json
+runtimes/
